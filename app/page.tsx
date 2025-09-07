@@ -1,29 +1,29 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
     <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
       <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+        <div className="text-center">
+          <h1 className="text-4xl font-bold text-green-500 mb-8">经典坦克大战</h1>
+          <Link 
+            href="/tank-battle.html"
+            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-green-500 text-black gap-2 hover:bg-green-600 font-medium text-lg sm:text-xl h-12 sm:h-14 px-6 sm:px-8"
+          >
+            🎮 开始游戏
+          </Link>
+        </div>
+        
+        <div className="bg-gray-900 p-6 rounded-lg max-w-md">
+          <h2 className="text-xl font-bold text-green-400 mb-4">游戏说明</h2>
+          <ul className="text-sm text-gray-300 space-y-2">
+            <li>• 使用方向键移动坦克</li>
+            <li>• 按空格键发射炮弹</li>
+            <li>• 消灭所有敌方坦克进入下一关</li>
+            <li>• 你有3条生命，小心敌方炮弹</li>
+          </ul>
+        </div>
 
         <div className="flex gap-4 items-center flex-col sm:flex-row">
           <a
